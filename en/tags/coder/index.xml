@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Coder on thewalterman&#39;s blog</title>
+    <link>https://thewalterman.github.io/en/tags/coder/</link>
+    <description>Recent content in Coder on thewalterman&#39;s blog</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://thewalterman.github.io/en/tags/coder/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>An AI Agent in the Workspace: Claude Code on Coder and Kubernetes</title>
+      <link>https://thewalterman.github.io/en/posts/coder/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thewalterman.github.io/en/posts/coder/</guid>
+      <description>Running Claude Code inside Coder workspaces on Kubernetes managed by Flux: locked-down pods, egress only through a proxy, a read-only managed policy the agent can&amp;#39;t change, and the trade-offs that remain.</description>
+    </item>
+  </channel>
+</rss>
